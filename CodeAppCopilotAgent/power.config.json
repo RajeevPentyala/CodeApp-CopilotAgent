@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "appId": "b611c6a3-2955-4de0-bd92-505976cd4c58",
+  "appDisplayName": "CodeAppCopilotAgent",
+  "region": "prod",
+  "environmentId": "fd599529-5edd-edd9-bcfa-a773a52ca103",
+  "description": "",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {
+    "336a2bdf-a0a8-4ea1-9a76-e08e7c3f1707": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_microsoftcopilotstudio",
+      "displayName": "Microsoft Copilot Studio",
+      "dataSources": [
+        "microsoftcopilotstudio"
+      ],
+      "dataSets": {}
+    }
+  },
+  "databaseReferences": {}
+}

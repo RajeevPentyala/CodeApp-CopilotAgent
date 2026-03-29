@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_power-pages_microsoft-learn__microsoft_docs_fetch",
+      "Bash(npm run:*)",
+      "Bash(node -e \"const p=require\\(''./package.json''\\); console.log\\(JSON.stringify\\({name:p.name,version:p.version,dependencies:p.dependencies,devDependencies:p.devDependencies},null,2\\)\\)\")"
+    ]
+  }
+}
